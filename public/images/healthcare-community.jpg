@@ -1,0 +1,59 @@
+<svg width="800" height="450" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad12" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E91E63;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#9C27B0;stop-opacity:0.2" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="#FFF7FA"/>
+  <rect width="800" height="450" fill="url(#grad12)"/>
+  
+  <!-- Community circle -->
+  <circle cx="400" cy="225" r="150" fill="#E91E63" opacity="0.1"/>
+  
+  <!-- Diverse people in circle -->
+  <circle cx="320" cy="180" r="30" fill="#E91E63"/>
+  <circle cx="480" cy="180" r="30" fill="#9C27B0"/>
+  <circle cx="400" cy="150" r="30" fill="#4CAF50"/>
+  <circle cx="350" cy="250" r="30" fill="#FF9800"/>
+  <circle cx="450" cy="250" r="30" fill="#2196F3"/>
+  
+  <circle cx="280" cy="220" r="25" fill="#9C27B0"/>
+  <circle cx="520" cy="220" r="25" fill="#4CAF50"/>
+  <circle cx="400" cy="280" r="25" fill="#E91E63"/>
+  
+  <!-- Connection lines -->
+  <line x1="400" y1="225" x2="320" y2="180" stroke="#E91E63" stroke-width="2" opacity="0.3"/>
+  <line x1="400" y1="225" x2="480" y2="180" stroke="#9C27B0" stroke-width="2" opacity="0.3"/>
+  <line x1="400" y1="225" x2="400" y2="150" stroke="#4CAF50" stroke-width="2" opacity="0.3"/>
+  <line x1="400" y1="225" x2="350" y2="250" stroke="#FF9800" stroke-width="2" opacity="0.3"/>
+  <line x1="400" y1="225" x2="450" y2="250" stroke="#2196F3" stroke-width="2" opacity="0.3"/>
+  
+  <!-- Heart in center -->
+  <path d="M400 210 C400 200 410 200 420 210 C430 210 440 220 440 230 C440 240 420 250 400 260 C380 250 360 240 360 230 C360 220 370 210 380 210 C390 210 400 200 400 210 Z" fill="#E91E63"/>
+  
+  <!-- Support symbols around -->
+  <circle cx="200" cy="150" r="20" fill="#4CAF50" opacity="0.3"/>
+  <path d="M200 140 Q200 135 205 130 L205 140 L200 145 L195 140 L195 135 Q195 135 200 140 Z" fill="#4CAF50"/>
+  
+  <circle cx="600" cy="150" r="20" fill="#2196F3" opacity="0.3"/>
+  <circle cx="600" cy="150" r="10" fill="#2196F3"/>
+  <circle cx="600" cy="150" r="5" fill="white"/>
+  
+  <circle cx="200" cy="300" r="20" fill="#FF9800" opacity="0.3"/>
+  <rect x="190" y="290" width="20" height="20" fill="#FF9800"/>
+  <rect x="195" y="295" width="10" height="10" fill="white"/>
+  
+  <circle cx="600" cy="300" r="20" fill="#9C27B0" opacity="0.3"/>
+  <path d="M600 290 Q600 285 605 280 L605 290 L600 295 L595 290 L595 285 Q595 285 600 290 Z" fill="#9C27B0"/>
+  
+  <!-- Text -->
+  <text x="400" y="380" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#1A1A1A">Healthcare Community</text>
+  <text x="400" y="410" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Together for Better Health</text>
+  
+  <!-- Labels -->
+  <text x="200" y="130" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#4CAF50">Support</text>
+  <text x="600" y="130" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#2196F3">Trust</text>
+  <text x="200" y="330" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#FF9800">Care</text>
+  <text x="600" y="330" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#9C27B0">Health</text>
+</svg>

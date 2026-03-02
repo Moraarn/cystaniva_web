@@ -1,0 +1,62 @@
+<svg width="600" height="800" viewBox="0 0 600 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad9" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4CAF50;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#2196F3;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="#FFF7FA"/>
+  <rect width="600" height="800" fill="url(#grad9)"/>
+  
+  <!-- Doctor figure -->
+  <circle cx="300" cy="300" r="80" fill="#4CAF50" opacity="0.2"/>
+  <circle cx="300" cy="280" r="35" fill="#4CAF50"/>
+  <path d="M280 320 Q300 340 320 320 L320 450 Q300 470 280 450 Z" fill="#4CAF50" opacity="0.6"/>
+  
+  <!-- Doctor coat -->
+  <rect x="270" y="330" width="60" height="80" rx="5" fill="white"/>
+  <rect x="265" y="325" width="70" height="90" rx="5" fill="#4CAF50" opacity="0.3"/>
+  
+  <!-- Stethoscope -->
+  <path d="M320 350 Q340 360 360 380 L360 420 Q340 440 320 430" stroke="#2196F3" stroke-width="3" fill="none"/>
+  <circle cx="360" cy="420" r="8" fill="#2196F3"/>
+  <circle cx="320" cy="350" r="5" fill="#2196F3"/>
+  
+  <!-- Medical cross on coat -->
+  <rect x="290" y="360" width="20" height="40" fill="white"/>
+  <rect x="280" y="370" width="40" height="20" fill="white"/>
+  
+  <!-- Head with medical cap -->
+  <path d="M270 270 Q300 250 330 270 Q320 260 300 265 Q280 260 270 270 Z" fill="#4CAF50" opacity="0.8"/>
+  <rect x="280" y="260" width="40" height="15" rx="5" fill="white"/>
+  
+  <!-- Medical symbols -->
+  <circle cx="150" cy="300" r="25" fill="#2196F3" opacity="0.3"/>
+  <path d="M150 290 Q150 285 155 280 L155 290 L150 295 L145 290 L145 285 Q145 285 150 290 Z" fill="#2196F3"/>
+  
+  <circle cx="450" cy="300" r="25" fill="#FF9800" opacity="0.3"/>
+  <rect x="440" y="290" width="20" height="20" fill="#FF9800"/>
+  <rect x="445" y="295" width="10" height="10" fill="white"/>
+  
+  <circle cx="150" cy="500" r="25" fill="#9C27B0" opacity="0.3"/>
+  <path d="M150 490 Q160 480 170 490 L170 510 Q160 520 150 510 Z" fill="#9C27B0"/>
+  
+  <circle cx="450" cy="500" r="25" fill="#E91E63" opacity="0.3"/>
+  <circle cx="450" cy="500" r="12" fill="#E91E63"/>
+  <circle cx="450" cy="500" r="6" fill="white"/>
+  
+  <!-- Text -->
+  <text x="300" y="600" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#1A1A1A">Clinicians</text>
+  <text x="300" y="630" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#666">Healthcare Professionals</text>
+  <text x="300" y="660" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Doctors & Medical Staff</text>
+  
+  <!-- Expertise labels -->
+  <text x="150" y="340" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#2196F3">Expertise</text>
+  <text x="450" y="340" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#FF9800">Diagnosis</text>
+  <text x="150" y="540" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#9C27B0">Treatment</text>
+  <text x="450" y="540" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#E91E63">Care</text>
+  
+  <!-- Trust badge -->
+  <rect x="200" y="700" width="200" height="40" rx="20" fill="#4CAF50" opacity="0.2"/>
+  <text x="300" y="725" font-family="Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#4CAF50">Trusted Medical Professionals</text>
+</svg>

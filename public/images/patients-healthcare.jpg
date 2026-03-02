@@ -1,0 +1,51 @@
+<svg width="600" height="800" viewBox="0 0 600 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E91E63;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#9C27B0;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="#FFF7FA"/>
+  <rect width="600" height="800" fill="url(#grad8)"/>
+  
+  <!-- Woman silhouette -->
+  <circle cx="300" cy="300" r="100" fill="#E91E63" opacity="0.2"/>
+  <circle cx="300" cy="280" r="40" fill="#E91E63"/>
+  <path d="M280 320 Q300 340 320 320 L320 450 Q300 470 280 450 Z" fill="#E91E63" opacity="0.6"/>
+  
+  <!-- Hair -->
+  <path d="M260 260 Q300 240 340 260 Q320 250 300 255 Q280 250 260 260 Z" fill="#880E4F"/>
+  
+  <!-- Heart health symbol -->
+  <path d="M300 380 C300 370 310 360 320 360 C330 360 340 370 340 380 C340 390 320 410 300 420 C280 410 260 390 260 380 C260 370 270 360 280 360 C290 360 300 370 300 380 Z" fill="#E91E63"/>
+  
+  <!-- Age indicator -->
+  <circle cx="300" cy="200" r="30" fill="#9C27B0"/>
+  <text x="300" y="210" font-family="Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="white">15-45</text>
+  
+  <!-- Health symbols around -->
+  <circle cx="150" cy="300" r="25" fill="#4CAF50" opacity="0.3"/>
+  <path d="M150 290 C150 285 155 280 160 280 C165 280 170 285 170 290 C170 295 165 300 160 300 C155 300 150 295 150 290 Z" fill="#4CAF50"/>
+  
+  <circle cx="450" cy="300" r="25" fill="#FF9800" opacity="0.3"/>
+  <rect x="440" y="290" width="20" height="20" fill="#FF9800"/>
+  <rect x="445" y="295" width="10" height="10" fill="white"/>
+  
+  <circle cx="150" cy="500" r="25" fill="#2196F3" opacity="0.3"/>
+  <circle cx="150" cy="500" r="12" fill="#2196F3"/>
+  <circle cx="150" cy="500" r="6" fill="white"/>
+  
+  <circle cx="450" cy="500" r="25" fill="#9C27B0" opacity="0.3"/>
+  <path d="M445 500 L455 500 M450 495 L450 505" stroke="#9C27B0" stroke-width="2"/>
+  
+  <!-- Text -->
+  <text x="300" y="600" font-family="Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#1A1A1A">Patients</text>
+  <text x="300" y="630" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#666">Women Seeking Healthcare</text>
+  <text x="300" y="660" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#666">Aged 15-45</text>
+  
+  <!-- Support indicators -->
+  <text x="150" y="340" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#4CAF50">Support</text>
+  <text x="450" y="340" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#FF9800">Care</text>
+  <text x="150" y="540" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#2196F3">Health</text>
+  <text x="450" y="540" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" fill="#9C27B0">Wellness</text>
+</svg>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create PNG Images</title>
+</head>
+<body>
+    <script>
+        // Function to create and download PNG images
+        function createImage(filename, width, height, gradient, title, description) {
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            
+            // Create gradient background
+            const grad = ctx.createLinearGradient(0, 0, width, height);
+            if (gradient === 'purple-pink') {
+                grad.addColorStop(0, '#E91E63');
+                grad.addColorStop(1, '#9C27B0');
+            } else if (gradient === 'blue-cyan') {
+                grad.addColorStop(0, '#2196F3');
+                grad.addColorStop(1, '#00BCD4');
+            } else if (gradient === 'green-emerald') {
+                grad.addColorStop(0, '#4CAF50');
+                grad.addColorStop(1, '#00E676');
+            } else if (gradient === 'orange-amber') {
+                grad.addColorStop(0, '#FF9800');
+                grad.addColorStop(1, '#FFC107');
+            } else if (gradient === 'red-rose') {
+                grad.addColorStop(0, '#F44336');
+                grad.addColorStop(1, '#E91E63');
+            } else if (gradient === 'indigo-purple') {
+                grad.addColorStop(0, '#3F51B5');
+                grad.addColorStop(1, '#9C27B0');
+            } else if (gradient === 'pink-rose') {
+                grad.addColorStop(0, '#E91E63');
+                grad.addColorStop(1, '#F06292');
+            } else if (gradient === 'green-blue') {
+                grad.addColorStop(0, '#4CAF50');
+                grad.addColorStop(1, '#2196F3');
+            } else {
+                grad.addColorStop(0, '#9E9E9E');
+                grad.addColorStop(1, '#757575');
+            }
+            
+            ctx.fillStyle = grad;
+            ctx.fillRect(0, 0, width, height);
+            
+            // Add semi-transparent overlay for text readability
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.3)';
+            ctx.fillRect(0, 0, width, height);
+            
+            // Add title
+            ctx.fillStyle = 'white';
+            ctx.font = 'bold 48px Arial';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText(title, width / 2, height / 2 - 20);
+            
+            // Add description
+            ctx.font = '20px Arial';
+            ctx.fillText(description.substring(0, 50) + '...', width / 2, height / 2 + 30);
+            
+            // Download the image
+            canvas.toBlob(function(blob) {
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = filename;
+                a.click();
+                URL.revokeObjectURL(url);
+            }, 'image/png');
+        }
+        
+        // Create all images
+        const images = [
+            { name: 'ai-risk-assessment.jpg', w: 800, h: 600, grad: 'purple-pink', title: 'AI Risk Assessment', desc: 'Early detection of ovarian cysts, menstrual disorders, and pregnancy complications using advanced AI algorithms.' },
+            { name: 'mobile-health-app.jpg', w: 800, h: 600, grad: 'blue-cyan', title: 'Mobile Health App', desc: 'Optimized for low-bandwidth environments and mobile browsers across African countries.' },
+            { name: 'multi-role-healthcare.jpg', w: 800, h: 600, grad: 'green-emerald', title: 'Multi-Role Healthcare', desc: 'Tailored experiences for patients, clinicians, clinics, NGOs, and administrators.' },
+            { name: 'health-tracking-dashboard.jpg', w: 800, h: 600, grad: 'orange-amber', title: 'Health Tracking', desc: 'Comprehensive menstrual cycle, pregnancy, and symptom monitoring with personalized insights.' },
+            { name: 'clinic-referral-system.jpg', w: 800, h: 600, grad: 'red-rose', title: 'Clinic Referrals', desc: 'Connect with nearby healthcare facilities and track referral progress.' },
+            { name: 'educational-health-content.jpg', w: 800, h: 600, grad: 'indigo-purple', title: 'Educational Content', desc: 'Accessible health information in multiple formats including text and audio.' },
+            { name: 'patients-healthcare.jpg', w: 600, h: 800, grad: 'pink-rose', title: 'Patients', desc: 'Women aged 15-45 seeking reproductive health support' },
+            { name: 'clinicians-doctors.jpg', w: 600, h: 800, grad: 'green-emerald', title: 'Clinicians', desc: 'Doctors and healthcare providers' },
+            { name: 'healthcare-clinics.jpg', w: 600, h: 800, grad: 'blue-cyan', title: 'Clinics', desc: 'Healthcare facilities and hospitals' },
+            { name: 'healthcare-partners.jpg', w: 600, h: 800, grad: 'orange-amber', title: 'Partners', desc: 'NGOs and government organizations' },
+            { name: 'healthcare-community.jpg', w: 800, h: 450, grad: 'purple-pink', title: 'Healthcare Community', desc: 'Together for Better Health' },
+            { name: 'healthcare-trust.jpg', w: 800, h: 450, grad: 'green-blue', title: 'Healthcare Trust', desc: 'Your Data is Safe and Protected' },
+            { name: 'hero-womens-health.jpg', w: 1920, h: 1080, grad: 'pink-rose', title: 'Women\'s Healthcare', desc: 'AI-Driven Health Solutions Across Africa' }
+        ];
+        
+        // Download each image with a small delay
+        images.forEach((img, index) => {
+            setTimeout(() => {
+                createImage(img.name, img.w, img.h, img.grad, img.title, img.desc);
+            }, index * 500);
+        });
+    </script>
+    <h1>Creating PNG Images...</h1>
+    <p>This page will automatically download all required PNG images for the CystaNiva landing page.</p>
+</body>
+</html>
