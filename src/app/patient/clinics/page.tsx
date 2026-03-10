@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { DashboardLayout } from "@/components/layout/dashboard-layout"
 import { Button } from "@/components/ui/button"
-import { MapPin, Phone, Star, Clock, Search, Filter } from "lucide-react"
+import { MapPin, Phone, Star, Clock, Search, Filter, Building2, AlertTriangle } from "lucide-react"
 
 export default function PatientClinics() {
   const [searchTerm, setSearchTerm] = useState("")
@@ -25,7 +25,7 @@ export default function PatientClinics() {
       phone: "+254 712 345 678",
       address: "Nairobi, Kenya",
       waitTime: "15-30 min",
-      image: "🏥"
+      icon: <Building2 className="h-5 w-5" />
     },
     {
       id: 2,
@@ -37,7 +37,7 @@ export default function PatientClinics() {
       phone: "+254 711 234 567",
       address: "Mombasa, Kenya",
       waitTime: "30-45 min",
-      image: "🏥"
+      icon: <Building2 className="h-5 w-5" />
     },
     {
       id: 3,
@@ -49,7 +49,7 @@ export default function PatientClinics() {
       phone: "+254 733 456 789",
       address: "Kisumu, Kenya",
       waitTime: "45-60 min",
-      image: "🏥"
+      icon: <Building2 className="h-5 w-5" />
     },
     {
       id: 4,
@@ -61,7 +61,7 @@ export default function PatientClinics() {
       phone: "+254 722 345 678",
       address: "Eldoret, Kenya",
       waitTime: "20-30 min",
-      image: "🏥"
+      icon: <Building2 className="h-5 w-5" />
     }
   ]
 
@@ -128,8 +128,8 @@ export default function PatientClinics() {
               <div className="p-6">
                 <div className="flex items-start justify-between mb-4">
                   <div className="flex items-center space-x-3">
-                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
-                      <span className="text-2xl">{clinic.image}</span>
+                    <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary">
+                      {clinic.icon}
                     </div>
                     <div>
                       <h3 className="font-semibold text-lg">{clinic.name}</h3>

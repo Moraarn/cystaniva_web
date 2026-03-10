@@ -1,9 +1,10 @@
 'use client'
 
+import { BookOpen, Headphones, Video, Star, Trophy, TrendingUp, Bell, FileText } from "lucide-react"
 import { useState } from "react"
 import { DashboardLayout } from "@/components/layout/dashboard-layout"
 import { Button } from "@/components/ui/button"
-import { BookOpen, Headphones, Video, FileText, Search, Filter, Clock, Star } from "lucide-react"
+import { Search, Filter, Clock } from "lucide-react"
 
 export default function PatientEducation() {
   const [searchTerm, setSearchTerm] = useState("")
@@ -28,7 +29,7 @@ export default function PatientEducation() {
       duration: "8 min read",
       rating: 4.8,
       views: 15234,
-      icon: "📚",
+      icon: <BookOpen className="h-5 w-5" />,
       featured: true
     },
     {
@@ -40,7 +41,7 @@ export default function PatientEducation() {
       duration: "12 min",
       rating: 4.9,
       views: 8921,
-      icon: "📹",
+      icon: <Video className="h-5 w-5" />,
       featured: true
     },
     {
@@ -52,7 +53,7 @@ export default function PatientEducation() {
       duration: "5 min",
       rating: 4.7,
       views: 6782,
-      icon: "🎧"
+      icon: <Headphones className="h-5 w-5" />
     },
     {
       id: 4,
@@ -63,7 +64,7 @@ export default function PatientEducation() {
       duration: "40 weeks",
       rating: 4.9,
       views: 12456,
-      icon: "📋"
+      icon: <BookOpen className="h-5 w-5" />
     },
     {
       id: 5,
@@ -74,7 +75,7 @@ export default function PatientEducation() {
       duration: "10 min read",
       rating: 4.6,
       views: 5432,
-      icon: "🧠"
+      icon: <BookOpen className="h-5 w-5" />
     },
     {
       id: 6,
@@ -85,7 +86,7 @@ export default function PatientEducation() {
       duration: "8 min",
       rating: 4.8,
       views: 9876,
-      icon: "📹"
+      icon: <Video className="h-5 w-5" />
     },
     {
       id: 7,
@@ -96,7 +97,7 @@ export default function PatientEducation() {
       duration: "15 min read",
       rating: 4.9,
       views: 11234,
-      icon: "📋"
+      icon: <BookOpen className="h-5 w-5" />
     },
     {
       id: 8,
@@ -107,7 +108,7 @@ export default function PatientEducation() {
       duration: "15 min",
       rating: 4.7,
       views: 3456,
-      icon: "🎧"
+      icon: <Headphones className="h-5 w-5" />
     }
   ]
 
@@ -199,8 +200,8 @@ export default function PatientEducation() {
             {content.filter(item => item.featured).map((item) => (
               <div key={item.id} className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg border border-primary/20 p-6">
                 <div className="flex items-start space-x-4">
-                  <div className="w-16 h-16 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <span className="text-2xl">{item.icon}</span>
+                  <div className="w-16 h-16 bg-primary/20 rounded-lg flex items-center justify-center flex-shrink-0 text-primary">
+                    {item.icon}
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center space-x-2 mb-2">
@@ -240,8 +241,8 @@ export default function PatientEducation() {
             {filteredContent.map((item) => (
               <div key={item.id} className="bg-card rounded-lg border border-border p-6 hover:shadow-lg transition-shadow cursor-pointer">
                 <div className="flex items-start space-x-3 mb-4">
-                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-                    <span className="text-xl">{item.icon}</span>
+                  <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0 text-primary">
+                    {item.icon}
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center space-x-2 mb-2">
@@ -281,21 +282,21 @@ export default function PatientEducation() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="text-center">
               <div className="w-16 h-16 bg-success/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl">📚</span>
+                <BookOpen className="h-8 w-8 text-success" />
               </div>
               <div className="text-2xl font-bold text-foreground">12</div>
               <div className="text-sm text-muted-foreground">Articles Read</div>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl">🎥</span>
+                <Video className="h-8 w-8 text-primary" />
               </div>
               <div className="text-2xl font-bold text-foreground">8</div>
               <div className="text-sm text-muted-foreground">Videos Watched</div>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-warning/10 rounded-full flex items-center justify-center mx-auto mb-3">
-                <span className="text-2xl">🎧</span>
+                <Headphones className="h-8 w-8 text-warning" />
               </div>
               <div className="text-2xl font-bold text-foreground">5</div>
               <div className="text-sm text-muted-foreground">Audio Sessions</div>

@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { DashboardLayout } from "@/components/layout/dashboard-layout"
 import { Button } from "@/components/ui/button"
-import { Bell, Calendar, Pill, Activity, CheckCircle, AlertTriangle, Info, Settings } from "lucide-react"
+import { Bell, Star, CheckCircle, Droplet, Pill, BookOpen, Settings, Activity, AlertTriangle, Calendar } from "lucide-react"
 
 export default function PatientNotifications() {
   const [filter, setFilter] = useState("all")
@@ -21,7 +21,7 @@ export default function PatientNotifications() {
       message: "Your next period is expected in 16 days",
       time: "2 hours ago",
       read: false,
-      icon: "🩸",
+      icon: <Droplet className="h-5 w-5" />,
       action: "View Calendar"
     },
     {
@@ -31,7 +31,7 @@ export default function PatientNotifications() {
       message: "Stay hydrated during your cycle to reduce bloating",
       time: "5 hours ago",
       read: false,
-      icon: "💧",
+      icon: <Droplet className="h-5 w-5" />,
       action: "Learn More"
     },
     {
@@ -41,7 +41,7 @@ export default function PatientNotifications() {
       message: "Time to take your iron supplements",
       time: "1 day ago",
       read: true,
-      icon: "💊",
+      icon: <Pill className="h-5 w-5" />,
       action: "Mark Taken"
     },
     {
@@ -51,7 +51,7 @@ export default function PatientNotifications() {
       message: "Your gynecologist appointment is tomorrow at 2:00 PM",
       time: "1 day ago",
       read: true,
-      icon: "📅",
+      icon: <Calendar className="h-5 w-5" />,
       action: "View Details"
     },
     {
@@ -61,7 +61,7 @@ export default function PatientNotifications() {
       message: "Your symptom patterns suggest mild hormonal fluctuations",
       time: "2 days ago",
       read: true,
-      icon: "🤖",
+      icon: <Activity className="h-5 w-5" />,
       action: "View Analysis"
     },
     {
@@ -71,7 +71,7 @@ export default function PatientNotifications() {
       message: "Check out our new guide on managing PCOS symptoms",
       time: "3 days ago",
       read: true,
-      icon: "📚",
+      icon: <BookOpen className="h-5 w-5" />,
       action: "Read Now"
     },
     {
@@ -81,7 +81,7 @@ export default function PatientNotifications() {
       message: "Your health profile has been successfully updated",
       time: "1 week ago",
       read: true,
-      icon: "✅",
+      icon: <CheckCircle className="h-5 w-5" />,
       action: "View Profile"
     }
   ]
@@ -100,12 +100,12 @@ export default function PatientNotifications() {
 
   const getTypeIcon = (type: string) => {
     switch (type) {
-      case "period-reminder": return <Calendar className="h-4 w-4" />
+      case "period-reminder": return <Droplet className="h-4 w-4" />
       case "health-tip": return <Activity className="h-4 w-4" />
       case "medication-reminder": return <Pill className="h-4 w-4" />
       case "appointment-reminder": return <Calendar className="h-4 w-4" />
-      case "ai-insight": return <CheckCircle className="h-4 w-4" />
-      case "educational": return <Info className="h-4 w-4" />
+      case "ai-insight": return <Activity className="h-4 w-4" />
+      case "educational": return <BookOpen className="h-4 w-4" />
       case "system": return <Settings className="h-4 w-4" />
       default: return <Bell className="h-4 w-4" />
     }
@@ -193,7 +193,7 @@ export default function PatientNotifications() {
                 <div className={`w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0 ${
                   !notification.read ? "bg-primary text-primary-foreground" : "bg-muted"
                 }`}>
-                  <span className="text-lg">{notification.icon}</span>
+                  {notification.icon}
                 </div>
                 <div className="flex-1">
                   <div className="flex items-start justify-between mb-2">
